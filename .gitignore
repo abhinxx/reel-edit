@@ -1,0 +1,7 @@
+# built locally, see README
+scripts/sheet
+scripts/frame
+scripts/capcheck
+__pycache__/
+.DS_Store
+caption-reference.jpg
